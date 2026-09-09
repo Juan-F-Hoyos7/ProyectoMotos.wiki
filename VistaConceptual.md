@@ -1,2 +1,2 @@
 # Modelo de clases
-<img width="693" height="157" alt="DiagramaMotos 1" src="https://github.com/user-attachments/assets/6a9bacb3-8287-4a0b-8f4f-8eb0d13a374a" />
+<img width="693" height="156" alt="Motos" src="https://github.com/user-attachments/assets/de76b100-5f05-4a9e-aa52-56ce8cee7c91" />
