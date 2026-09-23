@@ -1,2 +1,2 @@
 # Modelo de clases
-<img width="693" height="156" alt="Motos" src="https://github.com/user-attachments/assets/de76b100-5f05-4a9e-aa52-56ce8cee7c91" />
+<img width="2005" height="725" alt="Parqueadero Motos" src="https://github.com/user-attachments/assets/0c29c76d-3929-4044-9329-b30fd751ca6e" />
